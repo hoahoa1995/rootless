@@ -52,7 +52,7 @@ Author: hoa
 Name: AutoAllow
 
 Package: com.hoabeo.hbdevice
-Version: 0.1.0
+Version: 0.2.0
 Architecture: iphoneos-arm64
 Maintainer: hoa <hoanguyencongvo@gmail.com>
 Installed-Size: 29836
@@ -60,11 +60,11 @@ Pre-Depends: ellekit | mobilesubstrate
 Depends: ellekit | mobilesubstrate
 Conflicts: com.hoabeo.hbdevicesfr
 Replaces: com.hoabeo.hbdevicesfr
-Filename: debs/com.hoabeo.hbdevice-v5v-rootless-nodeps_0.1.0_iphoneos-arm64.deb
-Size: 12514918
-MD5sum: 0895e704ccb7f6f1883ab8202ad0807f
-SHA1: ea325e9be4a30762a9d8d1dfaa2f161d1729f385
-SHA256: 96a127b7f707d0646d88961758ab42feacbebf551513097f51d40ddaaf1d59c0
+Filename: debs/com.hoabeo.hbdevice-v5w-rootless_0.2.0_iphoneos-arm64.deb
+Size: 12513600
+MD5sum: 68c93004f920cf95316e6ac957ea08be
+SHA1: 170c13a75e6a43fa6c56f1e315822e7fe5f77b2b
+SHA256: bef9b9f6752c6b634f654484769d748d112e839ceefbc567946db198450bed48
 Section: Tweaks
 Priority: optional
 Description: HBDevice
