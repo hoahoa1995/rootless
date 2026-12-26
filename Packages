@@ -51,6 +51,22 @@ Tag: role::hacker, purpose::hacker
 Author: hoa
 Name: AutoAllow
 
+Package: com.hoabeo.batteryoptimizer
+Version: 1.0.0-4+debug
+Architecture: iphoneos-arm64
+Maintainer: HoaBEO <hoa.beo@example.com>
+Installed-Size: 272
+Depends: mobilesubstrate
+Filename: debs/com.hoabeo.batteryoptimizer_1.0.0-4+debug_iphoneos-arm64.deb
+Size: 25234
+MD5sum: 3e458ddf23bc947937632c77e9e4a7c9
+SHA1: ecb141905187264b41a51eb4e556b4b50ad135f2
+SHA256: 544d192e4d3f41e97f11ccca64caedda9c8f030eb7cef8fd718b8a3fafcbdddf
+Section: Tweaks
+Description: Optimizes battery performance by managing background processes and system resources efficiently.
+Author: HoaBEO
+Name: BatteryOptimizer
+
 Package: com.hoabeo.hbdevice
 Version: 0.2.0
 Architecture: iphoneos-arm64
@@ -102,6 +118,38 @@ Description: Stream iPhone screen to browser via port 7777 with AutoTouch coordi
 Author: hoa
 Name: ScreenWeb RH
 
+Package: com.hoabeo.showalert
+Version: 0.0.1-7+debug
+Architecture: iphoneos-arm64
+Maintainer: hoa
+Installed-Size: 360
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.hoabeo.showalert_0.0.1-7+debug_iphoneos-arm64.deb
+Size: 13208
+MD5sum: 6e808f54ca702b2e187c4cf0d406db75
+SHA1: a6d4e8b722d426c54e6cde32fc714028ce1d75a9
+SHA256: 5375feb0b37d17161a4fe84fbab63bc97e307687f0ad26fe820cd19d815721c6
+Section: Tweaks
+Description: CLI-controlled alert overlay tweak
+Author: hoa
+Name: showalert
+
+Package: com.hoabeo.thongbao
+Version: 0.0.1-4+debug
+Architecture: iphoneos-arm64
+Maintainer: hoa
+Installed-Size: 360
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.hoabeo.thongbao_0.0.1-4+debug_iphoneos-arm64.deb
+Size: 10920
+MD5sum: 9a1555987c321ff52cab0a8d106eed55
+SHA1: 7ac84e8fb3d0e02aafd4e9d7b77bfe72a01fed6c
+SHA256: b2c6fa5fb85ace17a1f9085791050ec9cb9c7ee30858a8ecc206f7c9d18f407a
+Section: Tweaks
+Description: CLI tool to display custom notifications on screen
+Author: hoa
+Name: thongbao
+
 Package: com.hoabeo.toolig
 Version: 0.0.3
 Architecture: iphoneos-arm64e
@@ -117,6 +165,121 @@ Section: Tweaks
 Description: Floating chat-bubble tool for IG (Update/Run/Stop, server/user/pass, load acc).
 Author: hoa
 Name: toolIG
+
+Package: com.mins.apphider
+Version: 0.0.1-152+debug
+Architecture: iphoneos-arm64
+Maintainer: Mins
+Installed-Size: 300
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.mins.apphider_0.0.1-152+rootles_ios15_ok_an_att.deb
+Size: 19952
+MD5sum: 3f2cc3eef7f1313a9a5c1a5b25eeb313
+SHA1: 354d58140750c869321a85572b60577a43e0f4d9
+SHA256: 543f13613acef708a2c935e2180f559dc53fc00a76b7b0a1cc324e056c17d8cc
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Mins
+Name: AppHider
+
+Package: com.mins.cranecmd
+Version: 0.0.1-32+debug
+Architecture: iphoneos-arm64
+Maintainer: Mins
+Installed-Size: 72
+Filename: debs/com.mins.cranecmd_0.0.1-32+debug_iphoneos-arm64.deb
+Size: 5274
+MD5sum: e7464d29a73d0a3dd4e223e79e40534d
+SHA1: f05bf6003f5a9a9b4888c7805e9585e01bba2a0d
+SHA256: a16d7cd016f22354bf0af827ff15b05bbdc3f58230356228ce35cb917b17e81c
+Section: System
+Description: An awesome tool of some sort!!
+Tag: role::hacker
+Author: Mins
+Name: CraneCmd
+
+Package: com.mins.fbcookie
+Version: 0.0.1-22+debug
+Architecture: iphoneos-arm64
+Maintainer: Mins
+Installed-Size: 1292
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.mins.fbcookie_0.0.1-22_rootLees.deb
+Size: 217522
+MD5sum: 80370d53686c35b210239dc2bfcab656
+SHA1: cd21e4f0734630dfbc278c0e3f1d0b008fae731a
+SHA256: c9d97e7b7ec2e27adecdfe83708277e030d8cba01483dad460440ff15a19c6ed
+Section: Tools
+Description: An awesome MobileSubstrate tweak!
+Author: Mins
+Name: FBCookie
+
+Package: com.mins.maction
+Version: 0.0.1-19+debug
+Architecture: iphoneos-arm64
+Maintainer: Mins
+Installed-Size: 276
+Filename: debs/com.mins.maction_onoff3g_rootless.deb
+Size: 12498
+MD5sum: b5a8d1eea1d59a94a50c4cb1008eff46
+SHA1: 8289de53a2d44ee78bbff7f87709776e265661b5
+SHA256: 1f421517d1418dadc6f03afe46a0a8eb7fcdc0e4bedbf0d2fd4974b621f70a00
+Section: Tweak
+Description: An awesome tool of some sort!!
+Tag: role::hacker
+Author: Mins
+Name: Mins Actions - Rootless
+
+Package: com.opa334.crane
+Version: 1.3.16-3
+Architecture: iphoneos-arm64
+Maintainer: opa334
+Installed-Size: 3228
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy, com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Filename: debs/com.opa334.crane_1.3.16-3_iphoneos-arm64.deb
+Size: 602488
+MD5sum: b13b2657cee6fed4980f5e0db682c082
+SHA1: 6882c644ec791b3a7ef8d86e09c703d30c3174d9
+SHA256: 87ed720a74364d059407ae24608839fba86008b480f036d4244f03bd65e6eb2b
+Section: Tweaks
+Description: Multiple containers for your applications!
+Author: opa334
+Name: Crane
+
+Package: com.toolios
+Version: 1.0-161+debug
+Architecture: iphoneos-arm64
+Maintainer: Hoa Vo <zalo:0964499212>
+Installed-Size: 1376
+Depends: firmware (>= 12.0), mobilesubstrate
+Filename: debs/com.toolios_1.0-161+debug_iphoneos-arm64.deb
+Size: 1097610
+MD5sum: 30710b319035ab6a0d6607092773cb31
+SHA1: 8a39a9fbb0f2aad89f3d6747ddfbf2e660e49c50
+SHA256: 7263510c094e3c708ba6a617d96093f0da92918ec27fc24b33ebd66b39f86a5d
+Section: Utilities
+Priority: optional
+Description: Professional Facebook automation tool with persistent background daemon. Supports server-controlled operations, automatic device management, and continuous background execution on jailbroken devices.
+Author: hoa
+Name: Tool Facebook (Daemon)
+
+Package: locsim
+Version: 1.1.8-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Installed-Size: 140
+Depends: libiosexec1 (>= 1.3.1)
+Provides: com.udevs.locsim (= 1.1.8-1)
+Filename: debs/locsim_1.1.8-1_iphoneos-arm64.deb
+Size: 34470
+MD5sum: 09db2172827d589ae2dda4970943795e
+SHA1: a925e4762396bb3947ad8fc047187c9c4991bb8d
+SHA256: 2e00869ebee4dba99f21f05ccc3ce77f2f8e7b759223bce4857f36491ab39eb7
+Section: Utilities
+Priority: optional
+Description: Simulate GPS location system-wide
+Author: udevs
 
 Package: ws.hbang.newterm3
 Version: 3.0~beta1
