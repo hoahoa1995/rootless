@@ -281,6 +281,26 @@ Priority: optional
 Description: Simulate GPS location system-wide
 Author: udevs
 
+Package: me.autotouch.autotouch.ios8.inputtext
+Version: 8.2.7
+Architecture: iphoneos-arm64
+Maintainer: Kent Krantz <kentkrantz@gmail.com>
+Installed-Size: 83596
+Depends: firmware (>= 12.2) | org.swift.libswift (>= 5.0), ellekit
+Conflicts: com.repo.xarold.com.autotouch8, repo.biteyourapple.net.autotouch8, repo.biteyourapple.net.autotouch, com.hackyouriphone.autotouch8
+Filename: debs/rootless.autotouch.ios8.inputtext_8.2.7_iphoneos-arm64.deb
+Size: 23980036
+MD5sum: c570a27739f7d295b2fc35a46e2ef80a
+SHA1: dd8c1dc73b217a507d461ebe059f209eff5edd59
+SHA256: f38d71f4079273cf53e6ada02640d87bcf7aebf9b0264918ebaab3c2620fa0d4
+Section: Utilities
+Priority: optional
+Homepage: https://autotouch.net
+Description: Record and playback touch operations, play macro scripts automatically.
+Author: Kent Krantz <kentkrantz@gmail.com>
+Icon: file:///Applications/AutoTouch.app/AppIcon60x60@2x.png
+Name: AutoTouch InputText
+
 Package: ws.hbang.newterm3
 Version: 3.0~beta1
 Architecture: iphoneos-arm64
